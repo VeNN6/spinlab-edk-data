@@ -498,5 +498,55 @@
         "citation": "该书 1947 年遗稿出版；西班牙《机密报》相关思想评述引录该句并注明出自《重负与神恩》",
         "sourceUrl": "https://www.elconfidencial.com/cultura/2026-04-01/simone-weil-filosofa-frase_4108541/",
         "createdAt": "2026-12-01"
-    }
+    },
+  {
+    "id": "eliot-unhistoric-acts",
+    "text": "世界一点点变好，有一部分靠的是那些没被写进历史的举动。",
+    "author": "乔治·艾略特",
+    "source": "《米德尔马契》（Middlemarch）",
+    "original": "the growing good of the world is partly dependent on unhistoric acts",
+    "citation": "终章 Finale 最后一段，叙述者评价多萝西娅一生的影响。",
+    "sourceUrl": "https://www.gutenberg.org/files/145/145-h/145-h.htm",
+    "createdAt": "2026-12-14"
+  },
+  {
+    "id": "thoreau-dawn-in-me",
+    "text": "我醒了，心里也有曙光，那才是清晨。",
+    "author": "亨利·戴维·梭罗",
+    "source": "《瓦尔登湖》（Walden）",
+    "original": "Morning is when I am awake and there is a dawn in me.",
+    "citation": "“Where I Lived, and What I Lived For”一章。",
+    "sourceUrl": "https://www.gutenberg.org/files/205/205-h/205-h.htm",
+    "createdAt": "2026-12-14"
+  },
+  {
+    "id": "austen-never-knew-myself",
+    "text": "直到这一刻，我才知道自己原来并不了解自己。",
+    "author": "简·奥斯汀",
+    "source": "《傲慢与偏见》（Pride and Prejudice）",
+    "original": "Till this moment, I never knew myself.",
+    "citation": "第 36 章，伊丽莎白重读达西的信后的独白。",
+    "sourceUrl": "https://www.gutenberg.org/files/1342/1342-h/1342-h.htm",
+    "createdAt": "2026-12-14"
+  },
+  {
+    "id": "dickens-keep-christmas-year",
+    "text": "我会把圣诞节放在心里，努力把它过成一整年的事。",
+    "author": "查尔斯·狄更斯",
+    "source": "《圣诞颂歌》（A Christmas Carol）",
+    "original": "I will honour Christmas in my heart, and try to keep it all the year.",
+    "citation": "第四节 “The Last of the Spirits”，斯克鲁奇面对圣诞未来之灵时说。",
+    "sourceUrl": "https://www.gutenberg.org/files/46/46-h/46-h.htm",
+    "createdAt": "2026-12-14"
+  },
+  {
+    "id": "shelley-great-sudden-change",
+    "text": "对人的心灵而言，没有什么比突如其来的剧变更痛苦。",
+    "author": "玛丽·雪莱",
+    "source": "《弗兰肯斯坦》（Frankenstein）",
+    "original": "Nothing is so painful to the human mind as a great and sudden change.",
+    "citation": "第 23 章，维克多回望遭遇剧变后的感受。",
+    "sourceUrl": "https://www.gutenberg.org/files/84/84-h/84-h.htm",
+    "createdAt": "2026-12-14"
+  }
 ]
