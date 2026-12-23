@@ -1,454 +1,454 @@
-﻿[
-    {
-        "id": "m-001",
-        "period": "morning",
-        "text": "早上好，愿今天有新的发现。"
-    },
-    {
-        "id": "m-002",
-        "period": "morning",
-        "text": "新的一天，从一口热饮开始。"
-    },
-    {
-        "id": "m-003",
-        "period": "morning",
-        "text": "早安，慢慢来也来得及。"
-    },
-    {
-        "id": "m-004",
-        "period": "morning",
-        "text": "今天的阳光，刚好够用。"
-    },
-    {
-        "id": "m-005",
-        "period": "morning",
-        "text": "早上好，先照顾好自己。"
-    },
-    {
-        "id": "m-006",
-        "period": "morning",
-        "text": "早安，愿今天顺顺当当。"
-    },
-    {
-        "id": "m-007",
-        "period": "morning",
-        "text": "醒来的这一刻，世界很轻。"
-    },
-    {
-        "id": "m-008",
-        "period": "morning",
-        "text": "早上好，去做一件小事吧。"
-    },
-    {
-        "id": "m-009",
-        "period": "morning",
-        "text": "早安，给今天留一点期待。"
-    },
-    {
-        "id": "m-010",
-        "period": "morning",
-        "text": "清晨的风，替你说声早安。"
-    },
-    {
-        "id": "m-011",
-        "period": "morning",
-        "text": "早上好，愿你被温柔以待。"
-    },
-    {
-        "id": "m-012",
-        "period": "morning",
-        "text": "早安，今天也值得认真生活。"
-    },
-    {
-        "id": "m-013",
-        "period": "morning",
-        "text": "天亮了，好事正在路上。"
-    },
-    {
-        "id": "m-014",
-        "period": "morning",
-        "text": "早上好，先伸个懒腰吧。"
-    },
-    {
-        "id": "m-015",
-        "period": "morning",
-        "text": "新的一天，慢慢打开就好。"
-    },
-    {
-        "id": "m-016",
-        "period": "morning",
-        "text": "早安，愿你有份好心情。"
-    },
-    {
-        "id": "n-001",
-        "period": "noon",
-        "text": "午安，记得给自己一点休息时间。"
-    },
-    {
-        "id": "n-002",
-        "period": "noon",
-        "text": "中午好，先吃顿热乎的。"
-    },
-    {
-        "id": "n-003",
-        "period": "noon",
-        "text": "午安，歇一会儿也没关系。"
-    },
-    {
-        "id": "n-004",
-        "period": "noon",
-        "text": "中午了，把忙碌放一放。"
-    },
-    {
-        "id": "n-005",
-        "period": "noon",
-        "text": "午安，愿你有个好胃口。"
-    },
-    {
-        "id": "n-006",
-        "period": "noon",
-        "text": "中午好，晒晒太阳再出发。"
-    },
-    {
-        "id": "n-007",
-        "period": "noon",
-        "text": "午安，慢慢吃，慢慢走。"
-    },
-    {
-        "id": "n-008",
-        "period": "noon",
-        "text": "中午好，今天已经走了一半。"
-    },
-    {
-        "id": "n-009",
-        "period": "noon",
-        "text": "午安，给自己十分钟安静。"
-    },
-    {
-        "id": "n-010",
-        "period": "noon",
-        "text": "中午好，别急着赶路。"
-    },
-    {
-        "id": "n-011",
-        "period": "noon",
-        "text": "午安，愿午后依旧明亮。"
-    },
-    {
-        "id": "n-012",
-        "period": "noon",
-        "text": "中午好，喝口水再继续。"
-    },
-    {
-        "id": "n-013",
-        "period": "noon",
-        "text": "午安，短暂的停靠也很好。"
-    },
-    {
-        "id": "n-014",
-        "period": "noon",
-        "text": "中午好，愿你被好好照顾。"
-    },
-    {
-        "id": "n-015",
-        "period": "noon",
-        "text": "午安，上午也辛苦了。"
-    },
-    {
-        "id": "n-016",
-        "period": "noon",
-        "text": "中午好，一切都在慢慢变好。"
-    },
-    {
-        "id": "a-001",
-        "period": "afternoon",
-        "text": "下午好，愿接下来的时光也充满惊喜。"
-    },
-    {
-        "id": "a-002",
-        "period": "afternoon",
-        "text": "下午好，慢一点也很好。"
-    },
-    {
-        "id": "a-003",
-        "period": "afternoon",
-        "text": "午后适合做点喜欢的事。"
-    },
-    {
-        "id": "a-004",
-        "period": "afternoon",
-        "text": "下午好，给自己留点空隙。"
-    },
-    {
-        "id": "a-005",
-        "period": "afternoon",
-        "text": "下午好，愿思路清晰心情轻。"
-    },
-    {
-        "id": "a-006",
-        "period": "afternoon",
-        "text": "阳光正好，继续慢慢来。"
-    },
-    {
-        "id": "a-007",
-        "period": "afternoon",
-        "text": "下午好，记得抬头看看天。"
-    },
-    {
-        "id": "a-008",
-        "period": "afternoon",
-        "text": "下午好，今天也在变好。"
-    },
-    {
-        "id": "a-009",
-        "period": "afternoon",
-        "text": "下午好，愿你被小事治愈。"
-    },
-    {
-        "id": "a-010",
-        "period": "afternoon",
-        "text": "下午好，别把弦绷得太紧。"
-    },
-    {
-        "id": "a-011",
-        "period": "afternoon",
-        "text": "下午好，来杯茶再继续。"
-    },
-    {
-        "id": "a-012",
-        "period": "afternoon",
-        "text": "下午好，愿你事事有着落。"
-    },
-    {
-        "id": "a-013",
-        "period": "afternoon",
-        "text": "下午好，想做的事就去做。"
-    },
-    {
-        "id": "a-014",
-        "period": "afternoon",
-        "text": "下午好，留一点时间给自己。"
-    },
-    {
-        "id": "a-015",
-        "period": "afternoon",
-        "text": "下午好，今天的光很温柔。"
-    },
-    {
-        "id": "a-016",
-        "period": "afternoon",
-        "text": "下午好，愿一切顺心。"
-    },
-    {
-        "id": "e-001",
-        "period": "evening",
-        "text": "晚上好，今天也辛苦了。"
-    },
-    {
-        "id": "e-002",
-        "period": "evening",
-        "text": "晚上好，剩下的时间留给自己。"
-    },
-    {
-        "id": "e-003",
-        "period": "evening",
-        "text": "天黑得刚好，适合放松。"
-    },
-    {
-        "id": "e-004",
-        "period": "evening",
-        "text": "晚上好，慢慢收拾这一天。"
-    },
-    {
-        "id": "e-005",
-        "period": "evening",
-        "text": "晚上好，愿你今晚睡得安稳。"
-    },
-    {
-        "id": "e-006",
-        "period": "evening",
-        "text": "晚上好，吃点热的东西吧。"
-    },
-    {
-        "id": "e-007",
-        "period": "evening",
-        "text": "晚上好，今天的你已经很好。"
-    },
-    {
-        "id": "e-008",
-        "period": "evening",
-        "text": "晚上好，把心事放轻一点。"
-    },
-    {
-        "id": "e-009",
-        "period": "evening",
-        "text": "晚上好，愿你被温柔包围。"
-    },
-    {
-        "id": "e-010",
-        "period": "evening",
-        "text": "晚上好，慢下来也没关系。"
-    },
-    {
-        "id": "e-011",
-        "period": "evening",
-        "text": "晚上好，给自己一点奖励。"
-    },
-    {
-        "id": "e-012",
-        "period": "evening",
-        "text": "晚上好，今天值得好好收尾。"
-    },
-    {
-        "id": "e-013",
-        "period": "evening",
-        "text": "晚上好，灯亮着，心也暖着。"
-    },
-    {
-        "id": "e-014",
-        "period": "evening",
-        "text": "晚上好，愿你有个好心情。"
-    },
-    {
-        "id": "e-015",
-        "period": "evening",
-        "text": "晚上好，明天再说也可以。"
-    },
-    {
-        "id": "e-016",
-        "period": "evening",
-        "text": "晚上好，谢谢你认真生活。"
-    },
-    {
-        "id": "t-001",
-        "period": "night",
-        "text": "夜深了，愿你有个好梦。"
-    },
-    {
-        "id": "t-002",
-        "period": "night",
-        "text": "夜深了，早点休息吧。"
-    },
-    {
-        "id": "t-003",
-        "period": "night",
-        "text": "夜色很轻，安心睡吧。"
-    },
-    {
-        "id": "t-004",
-        "period": "night",
-        "text": "夜深了，把今天放下。"
-    },
-    {
-        "id": "t-005",
-        "period": "night",
-        "text": "夜深了，愿你睡得踏实。"
-    },
-    {
-        "id": "t-006",
-        "period": "night",
-        "text": "夜深了，明天再继续。"
-    },
-    {
-        "id": "t-007",
-        "period": "night",
-        "text": "夜深了，记得关掉屏幕。"
-    },
-    {
-        "id": "t-008",
-        "period": "night",
-        "text": "夜深了，愿你被好梦接住。"
-    },
-    {
-        "id": "t-009",
-        "period": "night",
-        "text": "夜深了，世界也安静了。"
-    },
-    {
-        "id": "t-010",
-        "period": "night",
-        "text": "夜深了，先睡一觉再说。"
-    },
-    {
-        "id": "t-011",
-        "period": "night",
-        "text": "夜深了，愿你心里亮着灯。"
-    },
-    {
-        "id": "t-012",
-        "period": "night",
-        "text": "夜深了，好好照顾自己。"
-    },
-    {
-        "id": "t-013",
-        "period": "night",
-        "text": "夜深了，梦里有晴天。"
-    },
-    {
-        "id": "t-014",
-        "period": "night",
-        "text": "夜深了，今天到此为止。"
-    },
-    {
-        "id": "t-015",
-        "period": "night",
-        "text": "夜深了，晚安，好梦。"
-    },
-    {
-        "id": "t-016",
-        "period": "night",
-        "text": "夜深了，明天见。"
-    },
-    {
-        "id": "m-017",
-        "period": "morning",
-        "text": "早上好，窗边亮起来的时候，人也慢慢醒了。"
-    },
-    {
-        "id": "m-018",
-        "period": "morning",
-        "text": "早安，今天先按自己的节奏来。"
-    },
-    {
-        "id": "n-017",
-        "period": "noon",
-        "text": "中午好，吃完饭后靠一会儿，别急着忙。"
-    },
-    {
-        "id": "n-018",
-        "period": "noon",
-        "text": "午安，窗外的光正好，适合发会儿呆。"
-    },
-    {
-        "id": "a-017",
-        "period": "afternoon",
-        "text": "下午好，累的话就起来走两步。"
-    },
-    {
-        "id": "a-018",
-        "period": "afternoon",
-        "text": "下午好，手边的事一件件来就好。"
-    },
-    {
-        "id": "e-017",
-        "period": "evening",
-        "text": "傍晚好，回家路上慢一点，不着急。"
-    },
-    {
-        "id": "e-018",
-        "period": "evening",
-        "text": "晚上好，今天没做完的事，明天还有时间。"
-    },
-    {
-        "id": "t-017",
-        "period": "night",
-        "text": "夜深了，枕头拍松一点，睡得更舒服。"
-    },
-    {
-        "id": "t-018",
-        "period": "night",
-        "text": "晚安，房间暗下来，心也慢慢静了。"
-    },
+[
+  {
+    "id": "m-001",
+    "period": "morning",
+    "text": "早上好，愿今天有新的发现。"
+  },
+  {
+    "id": "m-002",
+    "period": "morning",
+    "text": "新的一天，从一口热饮开始。"
+  },
+  {
+    "id": "m-003",
+    "period": "morning",
+    "text": "早安，慢慢来也来得及。"
+  },
+  {
+    "id": "m-004",
+    "period": "morning",
+    "text": "今天的阳光，刚好够用。"
+  },
+  {
+    "id": "m-005",
+    "period": "morning",
+    "text": "早上好，先照顾好自己。"
+  },
+  {
+    "id": "m-006",
+    "period": "morning",
+    "text": "早安，愿今天顺顺当当。"
+  },
+  {
+    "id": "m-007",
+    "period": "morning",
+    "text": "醒来的这一刻，世界很轻。"
+  },
+  {
+    "id": "m-008",
+    "period": "morning",
+    "text": "早上好，去做一件小事吧。"
+  },
+  {
+    "id": "m-009",
+    "period": "morning",
+    "text": "早安，给今天留一点期待。"
+  },
+  {
+    "id": "m-010",
+    "period": "morning",
+    "text": "清晨的风，替你说声早安。"
+  },
+  {
+    "id": "m-011",
+    "period": "morning",
+    "text": "早上好，愿你被温柔以待。"
+  },
+  {
+    "id": "m-012",
+    "period": "morning",
+    "text": "早安，今天也值得认真生活。"
+  },
+  {
+    "id": "m-013",
+    "period": "morning",
+    "text": "天亮了，好事正在路上。"
+  },
+  {
+    "id": "m-014",
+    "period": "morning",
+    "text": "早上好，先伸个懒腰吧。"
+  },
+  {
+    "id": "m-015",
+    "period": "morning",
+    "text": "新的一天，慢慢打开就好。"
+  },
+  {
+    "id": "m-016",
+    "period": "morning",
+    "text": "早安，愿你有份好心情。"
+  },
+  {
+    "id": "n-001",
+    "period": "noon",
+    "text": "午安，记得给自己一点休息时间。"
+  },
+  {
+    "id": "n-002",
+    "period": "noon",
+    "text": "中午好，先吃顿热乎的。"
+  },
+  {
+    "id": "n-003",
+    "period": "noon",
+    "text": "午安，歇一会儿也没关系。"
+  },
+  {
+    "id": "n-004",
+    "period": "noon",
+    "text": "中午了，把忙碌放一放。"
+  },
+  {
+    "id": "n-005",
+    "period": "noon",
+    "text": "午安，愿你有个好胃口。"
+  },
+  {
+    "id": "n-006",
+    "period": "noon",
+    "text": "中午好，晒晒太阳再出发。"
+  },
+  {
+    "id": "n-007",
+    "period": "noon",
+    "text": "午安，慢慢吃，慢慢走。"
+  },
+  {
+    "id": "n-008",
+    "period": "noon",
+    "text": "中午好，今天已经走了一半。"
+  },
+  {
+    "id": "n-009",
+    "period": "noon",
+    "text": "午安，给自己十分钟安静。"
+  },
+  {
+    "id": "n-010",
+    "period": "noon",
+    "text": "中午好，别急着赶路。"
+  },
+  {
+    "id": "n-011",
+    "period": "noon",
+    "text": "午安，愿午后依旧明亮。"
+  },
+  {
+    "id": "n-012",
+    "period": "noon",
+    "text": "中午好，喝口水再继续。"
+  },
+  {
+    "id": "n-013",
+    "period": "noon",
+    "text": "午安，短暂的停靠也很好。"
+  },
+  {
+    "id": "n-014",
+    "period": "noon",
+    "text": "中午好，愿你被好好照顾。"
+  },
+  {
+    "id": "n-015",
+    "period": "noon",
+    "text": "午安，上午也辛苦了。"
+  },
+  {
+    "id": "n-016",
+    "period": "noon",
+    "text": "中午好，一切都在慢慢变好。"
+  },
+  {
+    "id": "a-001",
+    "period": "afternoon",
+    "text": "下午好，愿接下来的时光也充满惊喜。"
+  },
+  {
+    "id": "a-002",
+    "period": "afternoon",
+    "text": "下午好，慢一点也很好。"
+  },
+  {
+    "id": "a-003",
+    "period": "afternoon",
+    "text": "午后适合做点喜欢的事。"
+  },
+  {
+    "id": "a-004",
+    "period": "afternoon",
+    "text": "下午好，给自己留点空隙。"
+  },
+  {
+    "id": "a-005",
+    "period": "afternoon",
+    "text": "下午好，愿思路清晰心情轻。"
+  },
+  {
+    "id": "a-006",
+    "period": "afternoon",
+    "text": "阳光正好，继续慢慢来。"
+  },
+  {
+    "id": "a-007",
+    "period": "afternoon",
+    "text": "下午好，记得抬头看看天。"
+  },
+  {
+    "id": "a-008",
+    "period": "afternoon",
+    "text": "下午好，今天也在变好。"
+  },
+  {
+    "id": "a-009",
+    "period": "afternoon",
+    "text": "下午好，愿你被小事治愈。"
+  },
+  {
+    "id": "a-010",
+    "period": "afternoon",
+    "text": "下午好，别把弦绷得太紧。"
+  },
+  {
+    "id": "a-011",
+    "period": "afternoon",
+    "text": "下午好，来杯茶再继续。"
+  },
+  {
+    "id": "a-012",
+    "period": "afternoon",
+    "text": "下午好，愿你事事有着落。"
+  },
+  {
+    "id": "a-013",
+    "period": "afternoon",
+    "text": "下午好，想做的事就去做。"
+  },
+  {
+    "id": "a-014",
+    "period": "afternoon",
+    "text": "下午好，留一点时间给自己。"
+  },
+  {
+    "id": "a-015",
+    "period": "afternoon",
+    "text": "下午好，今天的光很温柔。"
+  },
+  {
+    "id": "a-016",
+    "period": "afternoon",
+    "text": "下午好，愿一切顺心。"
+  },
+  {
+    "id": "e-001",
+    "period": "evening",
+    "text": "晚上好，今天也辛苦了。"
+  },
+  {
+    "id": "e-002",
+    "period": "evening",
+    "text": "晚上好，剩下的时间留给自己。"
+  },
+  {
+    "id": "e-003",
+    "period": "evening",
+    "text": "天黑得刚好，适合放松。"
+  },
+  {
+    "id": "e-004",
+    "period": "evening",
+    "text": "晚上好，慢慢收拾这一天。"
+  },
+  {
+    "id": "e-005",
+    "period": "evening",
+    "text": "晚上好，愿你今晚睡得安稳。"
+  },
+  {
+    "id": "e-006",
+    "period": "evening",
+    "text": "晚上好，吃点热的东西吧。"
+  },
+  {
+    "id": "e-007",
+    "period": "evening",
+    "text": "晚上好，今天的你已经很好。"
+  },
+  {
+    "id": "e-008",
+    "period": "evening",
+    "text": "晚上好，把心事放轻一点。"
+  },
+  {
+    "id": "e-009",
+    "period": "evening",
+    "text": "晚上好，愿你被温柔包围。"
+  },
+  {
+    "id": "e-010",
+    "period": "evening",
+    "text": "晚上好，慢下来也没关系。"
+  },
+  {
+    "id": "e-011",
+    "period": "evening",
+    "text": "晚上好，给自己一点奖励。"
+  },
+  {
+    "id": "e-012",
+    "period": "evening",
+    "text": "晚上好，今天值得好好收尾。"
+  },
+  {
+    "id": "e-013",
+    "period": "evening",
+    "text": "晚上好，灯亮着，心也暖着。"
+  },
+  {
+    "id": "e-014",
+    "period": "evening",
+    "text": "晚上好，愿你有个好心情。"
+  },
+  {
+    "id": "e-015",
+    "period": "evening",
+    "text": "晚上好，明天再说也可以。"
+  },
+  {
+    "id": "e-016",
+    "period": "evening",
+    "text": "晚上好，谢谢你认真生活。"
+  },
+  {
+    "id": "t-001",
+    "period": "night",
+    "text": "夜深了，愿你有个好梦。"
+  },
+  {
+    "id": "t-002",
+    "period": "night",
+    "text": "夜深了，早点休息吧。"
+  },
+  {
+    "id": "t-003",
+    "period": "night",
+    "text": "夜色很轻，安心睡吧。"
+  },
+  {
+    "id": "t-004",
+    "period": "night",
+    "text": "夜深了，把今天放下。"
+  },
+  {
+    "id": "t-005",
+    "period": "night",
+    "text": "夜深了，愿你睡得踏实。"
+  },
+  {
+    "id": "t-006",
+    "period": "night",
+    "text": "夜深了，明天再继续。"
+  },
+  {
+    "id": "t-007",
+    "period": "night",
+    "text": "夜深了，记得关掉屏幕。"
+  },
+  {
+    "id": "t-008",
+    "period": "night",
+    "text": "夜深了，愿你被好梦接住。"
+  },
+  {
+    "id": "t-009",
+    "period": "night",
+    "text": "夜深了，世界也安静了。"
+  },
+  {
+    "id": "t-010",
+    "period": "night",
+    "text": "夜深了，先睡一觉再说。"
+  },
+  {
+    "id": "t-011",
+    "period": "night",
+    "text": "夜深了，愿你心里亮着灯。"
+  },
+  {
+    "id": "t-012",
+    "period": "night",
+    "text": "夜深了，好好照顾自己。"
+  },
+  {
+    "id": "t-013",
+    "period": "night",
+    "text": "夜深了，梦里有晴天。"
+  },
+  {
+    "id": "t-014",
+    "period": "night",
+    "text": "夜深了，今天到此为止。"
+  },
+  {
+    "id": "t-015",
+    "period": "night",
+    "text": "夜深了，晚安，好梦。"
+  },
+  {
+    "id": "t-016",
+    "period": "night",
+    "text": "夜深了，明天见。"
+  },
+  {
+    "id": "m-017",
+    "period": "morning",
+    "text": "早上好，窗边亮起来的时候，人也慢慢醒了。"
+  },
+  {
+    "id": "m-018",
+    "period": "morning",
+    "text": "早安，今天先按自己的节奏来。"
+  },
+  {
+    "id": "n-017",
+    "period": "noon",
+    "text": "中午好，吃完饭后靠一会儿，别急着忙。"
+  },
+  {
+    "id": "n-018",
+    "period": "noon",
+    "text": "午安，窗外的光正好，适合发会儿呆。"
+  },
+  {
+    "id": "a-017",
+    "period": "afternoon",
+    "text": "下午好，累的话就起来走两步。"
+  },
+  {
+    "id": "a-018",
+    "period": "afternoon",
+    "text": "下午好，手边的事一件件来就好。"
+  },
+  {
+    "id": "e-017",
+    "period": "evening",
+    "text": "傍晚好，回家路上慢一点，不着急。"
+  },
+  {
+    "id": "e-018",
+    "period": "evening",
+    "text": "晚上好，今天没做完的事，明天还有时间。"
+  },
+  {
+    "id": "t-017",
+    "period": "night",
+    "text": "夜深了，枕头拍松一点，睡得更舒服。"
+  },
+  {
+    "id": "t-018",
+    "period": "night",
+    "text": "晚安，房间暗下来，心也慢慢静了。"
+  },
   {
     "id": "m-019",
     "period": "morning",
@@ -473,5 +473,30 @@
     "id": "t-019",
     "period": "night",
     "text": "晚安，把手机放远一点，给夜里留些安静。"
+  },
+  {
+    "id": "m-020",
+    "period": "morning",
+    "text": "早安，外套穿暖一点，再出门迎接今天。"
+  },
+  {
+    "id": "n-020",
+    "period": "noon",
+    "text": "中午好，午饭的香气值得慢慢享受。"
+  },
+  {
+    "id": "a-020",
+    "period": "afternoon",
+    "text": "下午好，坐久了就站起来伸展一下。"
+  },
+  {
+    "id": "e-020",
+    "period": "evening",
+    "text": "傍晚好，天渐渐暗了，去吃顿喜欢的饭吧。"
+  },
+  {
+    "id": "t-020",
+    "period": "night",
+    "text": "晚安，把闹钟设好，今天便安心结束。"
   }
 ]

@@ -1,504 +1,504 @@
-﻿[
-    {
-        "id": "q-001",
-        "text": "行到水穷处，坐看云起时。",
-        "author": "王维",
-        "source": "《终南别业》"
-    },
-    {
-        "id": "q-002",
-        "text": "采菊东篱下，悠然见南山。",
-        "author": "陶渊明",
-        "source": "《饮酒·其五》"
-    },
-    {
-        "id": "q-003",
-        "text": "海内存知己，天涯若比邻。",
-        "author": "王勃",
-        "source": "《送杜少府之任蜀州》"
-    },
-    {
-        "id": "q-004",
-        "text": "山重水复疑无路，柳暗花明又一村。",
-        "author": "陆游",
-        "source": "《游山西村》"
-    },
-    {
-        "id": "q-005",
-        "text": "沉舟侧畔千帆过，病树前头万木春。",
-        "author": "刘禹锡",
-        "source": "《酬乐天扬州初逢席上见赠》"
-    },
-    {
-        "id": "q-006",
-        "text": "人生如逆旅，我亦是行人。",
-        "author": "苏轼",
-        "source": "《临江仙·送钱穆父》"
-    },
-    {
-        "id": "q-007",
-        "text": "黑夜给了我黑色的眼睛，我却用它寻找光明。",
-        "author": "顾城",
-        "source": "《一代人》"
-    },
-    {
-        "id": "q-008",
-        "text": "面朝大海，春暖花开。",
-        "author": "海子",
-        "source": "《面朝大海，春暖花开》"
-    },
-    {
-        "id": "q-009",
-        "text": "我达达的马蹄是美丽的错误。",
-        "author": "郑愁予",
-        "source": "《错误》"
-    },
-    {
-        "id": "q-010",
-        "text": "你记得也好，最好你忘掉。",
-        "author": "徐志摩",
-        "source": "《偶然》"
-    },
-    {
-        "id": "q-011",
-        "text": "从明天起，做一个幸福的人。",
-        "author": "海子",
-        "source": "《面朝大海，春暖花开》"
-    },
-    {
-        "id": "q-012",
-        "text": "一个人可以被毁灭，但不能被打败。",
-        "author": "欧内斯特·海明威",
-        "source": "《老人与海》"
-    },
-    {
-        "id": "q-013",
-        "text": "真正重要的东西，用眼睛是看不见的。",
-        "author": "安托万·德·圣埃克苏佩里",
-        "source": "《小王子》"
-    },
-    {
-        "id": "q-014",
-        "text": "我步入丛林，因为我希望生活得有意义。",
-        "author": "亨利·戴维·梭罗",
-        "source": "《瓦尔登湖》"
-    },
-    {
-        "id": "q-015",
-        "text": "生如夏花之绚烂，死如秋叶之静美。",
-        "author": "泰戈尔",
-        "source": "《飞鸟集》"
-    },
-    {
-        "id": "q-016",
-        "text": "这是最好的时代，也是最坏的时代。",
-        "author": "查尔斯·狄更斯",
-        "source": "《双城记》"
-    },
-    {
-        "id": "q-017",
-        "text": "我们仰望同一片天空，却看着不同的地方。",
-        "author": "村上春树",
-        "source": "《挪威的森林》"
-    },
-    {
-        "id": "q-018",
-        "text": "幸福的家庭都是相似的，不幸的家庭各有各的不幸。",
-        "author": "列夫·托尔斯泰",
-        "source": "《安娜·卡列尼娜》"
-    },
-    {
-        "id": "q-019",
-        "text": "生活在别处。",
-        "author": "米兰·昆德拉",
-        "source": "《生活在别处》"
-    },
-    {
-        "id": "q-020",
-        "text": "人是一根能思想的苇草。",
-        "author": "布莱兹·帕斯卡",
-        "source": "《思想录》"
-    },
-    {
-        "id": "q-021",
-        "text": "我不是鸟，也没有网罗捕捉我。",
-        "author": "夏洛蒂·勃朗特",
-        "source": "《简·爱》"
-    },
-    {
-        "id": "q-022",
-        "text": "凡是过往，皆为序章。",
-        "author": "威廉·莎士比亚",
-        "source": "《暴风雨》"
-    },
-    {
-        "id": "q-023",
-        "text": "冬天来了，春天还会远吗？",
-        "author": "珀西·比希·雪莱",
-        "source": "《西风颂》"
-    },
-    {
-        "id": "q-024",
-        "text": "我们唯一需要恐惧的，就是恐惧本身。",
-        "author": "富兰克林·德拉诺·罗斯福",
-        "source": "罗斯福首次就职演说"
-    },
-    {
-        "id": "q-025",
-        "text": "一个人知道自己为什么而活，就能忍受任何一种生活。",
-        "author": "弗里德里希·尼采",
-        "source": "《偶像的黄昏》"
-    },
-    {
-        "id": "q-026",
-        "text": "我思故我在。",
-        "author": "勒内·笛卡尔",
-        "source": "《谈谈方法》"
-    },
-    {
-        "id": "q-027",
-        "text": "毕竟，明天又是新的一天。",
-        "author": "电影台词",
-        "source": "电影《乱世佳人》"
-    },
-    {
-        "id": "q-028",
-        "text": "希望是美好的，也许是人间至善。",
-        "author": "电影台词",
-        "source": "电影《肖申克的救赎》"
-    },
-    {
-        "id": "q-029",
-        "text": "生活就像一盒巧克力，你永远不知道下一颗是什么味道。",
-        "author": "电影台词",
-        "source": "电影《阿甘正传》"
-    },
-    {
-        "id": "q-030",
-        "text": "有些鸟儿是关不住的。",
-        "author": "电影台词",
-        "source": "电影《肖申克的救赎》"
-    },
-    {
-        "id": "q-031",
-        "text": "为什么我们跌倒？为了学会重新站起来。",
-        "author": "电影台词",
-        "source": "电影《蝙蝠侠：侠影之谜》"
-    },
-    {
-        "id": "q-032",
-        "text": "没有人是完美的。",
-        "author": "电影台词",
-        "source": "电影《热情似火》"
-    },
-    {
-        "id": "q-033",
-        "text": "及时行乐，抓住今天。",
-        "author": "电影台词",
-        "source": "电影《死亡诗社》"
-    },
-    {
-        "id": "q-034",
-        "text": "愿原力与你同在。",
-        "author": "电影台词",
-        "source": "电影《星球大战》"
-    },
-    {
-        "id": "q-035",
-        "text": "飞向宇宙，浩瀚无垠！",
-        "author": "电影台词",
-        "source": "电影《玩具总动员》"
-    },
-    {
-        "id": "q-036",
-        "text": "人生没有彩排，每一天都是现场直播。",
-        "author": "电影台词",
-        "source": "电影《楚门的世界》"
-    },
-    {
-        "id": "q-037",
-        "text": "我想成为一个更好的人。",
-        "author": "电影台词",
-        "source": "电影《尽善尽美》"
-    },
-    {
-        "id": "q-038",
-        "text": "只要你想，人生随时可以重新开始。",
-        "author": "电影台词",
-        "source": "电影《本杰明·巴顿奇事》"
-    },
-    {
-        "id": "q-039",
-        "text": "你不能总是停留在过去。",
-        "author": "电影台词",
-        "source": "电影《飞屋环游记》"
-    },
-    {
-        "id": "q-040",
-        "text": "向前走，别回头。",
-        "author": "电影台词",
-        "source": "电影《千与千寻》"
-    },
-    {
-        "id": "q-041",
-        "text": "未经审视的生活不值得过。",
-        "author": "苏格拉底",
-        "source": "柏拉图《申辩篇》"
-    },
-    {
-        "id": "q-042",
-        "text": "千里之行，始于足下。",
-        "author": "老子",
-        "source": "《道德经》"
-    },
-    {
-        "id": "q-043",
-        "text": "知之者不如好之者，好之者不如乐之者。",
-        "author": "孔子",
-        "source": "《论语·雍也》"
-    },
-    {
-        "id": "q-044",
-        "text": "人不能两次踏进同一条河流。",
-        "author": "赫拉克利特",
-        "source": "赫拉克利特哲学残篇"
-    },
-    {
-        "id": "q-045",
-        "text": "困扰人的不是事情本身，而是人对事情的看法。",
-        "author": "爱比克泰德",
-        "source": "《手册》"
-    },
-    {
-        "id": "q-046",
-        "text": "想象力比知识更重要。",
-        "author": "阿尔伯特·爱因斯坦",
-        "source": "1929 年《星期六晚邮报》采访"
-    },
-    {
-        "id": "q-047",
-        "text": "凡是不能毁灭我的，必使我强大。",
-        "author": "弗里德里希·尼采",
-        "source": "《偶像的黄昏》"
-    },
-    {
-        "id": "q-048",
-        "text": "人生而自由，却无往不在枷锁之中。",
-        "author": "让-雅克·卢梭",
-        "source": "《社会契约论》"
-    },
-    {
-        "id": "q-049",
-        "text": "吾生也有涯，而知也无涯。",
-        "author": "庄子",
-        "source": "《庄子·养生主》"
-    },
-    {
-        "id": "q-050",
-        "text": "你可以控制自己的思想，却不能控制外界发生的一切。",
-        "author": "马可·奥勒留",
-        "source": "《沉思录》"
-    },
-    {
-        "id": "camus-rebel-we-exist",
-        "text": "我反抗，故我们存在。",
-        "author": "阿尔贝·加缪",
-        "source": "《反抗者》",
-        "original": "Je me révolte, donc nous sommes.",
-        "citation": "《反抗者》第四部分“反抗与艺术”前后的核心命题；中文版可参见浦睿文化｜湖南文艺出版社 2025 年译本（严慧莹译）",
-        "sourceUrl": "https://news.qq.com/rain/a/20250623A05J8Z00",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "borges-moon-sadness",
-        "text": "我给你一个久久地望着孤月的人的悲哀。",
-        "author": "豪尔赫·路易斯·博尔赫斯",
-        "source": "《我用什么才能留住你》",
-        "original": "Te ofrezco la tristeza de un hombre que ha mirado largamente la luna solitaria.",
-        "citation": "该诗写于 1934 年，后收入诗集《另一个，同一个》（1964）；此句为诗中名句之一",
-        "sourceUrl": "https://baike.baidu.com/item/我用什么才能留住你",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "dostoevsky-dont-lie-to-yourself",
-        "text": "主要的是勿对自己说谎。",
-        "author": "费奥多尔·陀思妥耶夫斯基",
-        "source": "《卡拉马佐夫兄弟》",
-        "original": "Главное — не лгите себе.",
-        "citation": "小说中佐西马长老的教诲，荣如德译本引作“主要的是勿对自己说谎”；参见豆瓣《卡拉马佐夫兄弟》原文摘录",
-        "sourceUrl": "https://book.douban.com/subject/1043049/doubanapp/dispatch?uri=/annotation/11095739/",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "liu-cixin-arrogance-not-weakness",
-        "text": "弱小和无知不是生存的障碍，傲慢才是。",
-        "author": "刘慈欣",
-        "source": "《三体Ⅲ·死神永生》",
-        "original": "弱小和无知不是生存的障碍，傲慢才是。",
-        "citation": "重庆出版社 2010 年版，第 414 页；书中白 Ice 的台词",
-        "sourceUrl": "https://book.douban.com/annotation/104550799/",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "yu-hua-live-for-living-itself",
-        "text": "人是为活着本身而活着的，而不是为了活着之外的任何事物所活着。",
-        "author": "余华",
-        "source": "《活着》",
-        "original": "人是为活着本身而活着的，而不是为了活着之外的任何事物所活着。",
-        "citation": "《活着》中文版自序；作家出版社版序言第 3 页附近",
-        "sourceUrl": "https://book.douban.com/annotation/20001445/",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "blade-runner-tears-in-rain",
-        "text": "所有这些时刻，终将随时间消逝，一如眼泪消失在雨中。",
-        "author": "罗伊·巴蒂（《银翼杀手》角色，鲁特格尔·哈尔饰）",
-        "source": "电影《银翼杀手》（Blade Runner, 1982）",
-        "original": "All those... moments... will be lost in time, like tears... in... rain.",
-        "citation": "影片结尾 Roy Batty 的临终独白；英文原文及通行中译见维基百科“雨中泪水独白”词条",
-        "sourceUrl": "https://zh.wikipedia.org/wiki/雨中泪水独白",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "lotr-sam-carry-you",
-        "text": "我背不动它……但我可以背你！",
-        "author": "山姆怀斯·甘姆吉（《指环王》角色，肖恩·奥斯汀饰）",
-        "source": "电影《指环王：王者归来》（The Lord of the Rings: The Return of the King, 2003）",
-        "original": "I can't carry it for you... but I can carry you!",
-        "citation": "末日火山前 Sam 对 Frodo 说的台词；IMDb 引作 “I can't carry it for you... but I can carry you!”",
-        "sourceUrl": "https://www.imdb.com/title/tt0167260/quotes/?item=qt0355188",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "sagan-pale-blue-dot-home",
-        "text": "就在这里。那是家园。那就是我们。",
-        "author": "卡尔·萨根",
-        "source": "《暗淡蓝点》（Pale Blue Dot）",
-        "original": "That's here. That's home. That's us.",
-        "citation": "Random House 1994 年版；中文可参见叶式辉、黄一勤译，上海科技教育出版社 2000 年版。通行中译也引作“那是我们的家园，我们的一切”",
-        "sourceUrl": "https://zh.wikipedia.org/wiki/暗淡蓝点",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "arendt-thought-life-experience",
-        "text": "思想自身乃是源自生活经验中的事件，而且必须始终与它们维持联结，将它们作为指引方向的唯一路标。",
-        "author": "汉娜·阿伦特",
-        "source": "《过去与未来之间：政治思考的八场练习》",
-        "original": "Thought itself arises out of incidents of living experience and must remain bound to them as the only guideposts by which to take its bearings.",
-        "citation": "该书序言；中译见上海人民出版社/译林出版社相关译本及澎湃新闻书摘",
-        "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_28932107",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "darwin-endless-forms",
-        "text": "……最美丽、最奇妙的无尽形态，过去在演化，现在仍在演化。",
-        "author": "查尔斯·达尔文",
-        "source": "《物种起源》（On the Origin of Species）",
-        "original": "…endless forms most beautiful and most wonderful have been, and are being, evolved.",
-        "citation": "全书结尾段；Google Books 所引《物种起源》作者简介页亦收录此句",
-        "sourceUrl": "https://books.google.com.sg/books/about/On_the_Origin_of_Species.html?id=QYgAAAAAMAAJ",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "beauvoir-becoming-woman",
-        "text": "我们并非生来就是女人，而是成为女人。",
-        "author": "西蒙娜·德·波伏娃",
-        "source": "《第二性》（Le Deuxième Sexe）",
-        "original": "On ne naît pas femme, on le devient.",
-        "citation": "法语原句出自《第二性》；郑克鲁译本、上海译文出版社版通行中译亦作“女人不是天生的，而是后天形成的”",
-        "sourceUrl": "https://www.hujiang.com/fr/bei/er/4783.html",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "life-is-beautiful-sunflowers",
-        "text": "你看向日葵：它们向太阳弯腰，但如果一棵向日葵弯得太厉害，那就说明它已经死了。",
-        "author": "圭多（《美丽人生》角色，罗伯托·贝尼尼饰）",
-        "source": "电影《美丽人生》（La vita è bella, 1997）",
-        "original": "Guarda i girasoli: loro si inchinano al sole, ma se uno è troppo inchinato vuol dire che è morto.",
-        "citation": "影片中圭多台词；意大利语原文见沪江意大利语整理的经典台词",
-        "sourceUrl": "https://it.hujiang.com/new/p793105/",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "russell-beggar-jealousy",
-        "text": "乞丐并不会妒忌百万富翁，但是他肯定会妒忌收入更高的乞丐。",
-        "author": "伯特兰·罗素",
-        "source": "《幸福之路》（The Conquest of Happiness）",
-        "original": "乞丐并不会妒忌百万富翁，但是他肯定会妒忌收入更高的乞丐。",
-        "citation": "1930 年出版；维基语录引录该句并标注出自《幸福之路》",
-        "sourceUrl": "https://zh.wikiquote.org/wiki/伯特兰·罗素",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "fitzgerald-boats-against-current",
-        "text": "于是我们奋力向前划，逆流而上的小舟，不停地倒退，进入过去。",
-        "author": "F. S. 司各特·菲茨杰拉德",
-        "source": "《了不起的盖茨比》（The Great Gatsby）",
-        "original": "So we beat on, boats against the current, borne back ceaselessly into the past.",
-        "citation": "全书最后一句；Scribner 出版社通行版本",
-        "sourceUrl": "https://www.gutenberg.org/ebooks/64317",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "feynman-not-fool-yourself",
-        "text": "第一条原则是：你不能欺骗自己——而你是最容易被自己欺骗的人。",
-        "author": "理查德·费曼",
-        "source": "1974 年加州理工学院毕业典礼演讲《货物崇拜科学》（Cargo Cult Science）",
-        "original": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
-        "citation": "该演讲后发表于《工程与科学》杂志；加州理工学院及多家学术资料收录原文",
-        "sourceUrl": "https://calteches.library.caltech.edu/51/2/CargoCult.htm",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "marquez-ice-remembrance",
-        "text": "许多年之后，面对行刑队，奥雷里亚诺·布恩迪亚上校将会回想起父亲带他去见识冰块的那个遥远的下午。",
-        "author": "加夫列尔·加西亚·马尔克斯",
-        "source": "《百年孤独》（Cien años de soledad）",
-        "original": "Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía había de recordar aquella tarde remota en que su padre lo llevó a conocer el hielo.",
-        "citation": "全书开篇第一句；范晔译本，南海出版公司版",
-        "sourceUrl": "https://book.douban.com/subject/6082808/",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "vonnegut-so-it-goes",
-        "text": "事情就是这样。",
-        "author": "库尔特·冯内古特",
-        "source": "《五号屠场》（Slaughterhouse-Five）",
-        "original": "So it goes.",
-        "citation": "小说中反复出现的叙述句，每当有人死去时出现；英文原版及冯内古特相关研究资料均收录",
-        "sourceUrl": "https://www.bookmall.com.cn/goods.php?id=20180925001",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "turing-machine-think-bbc",
-        "text": "如果机器能够思考，它可能会比我们思考得更聪明，那么我们将置身何处？",
-        "author": "艾伦·图灵",
-        "source": "1951 年 BBC 广播节目发言",
-        "original": "If a machine can think, it might think more intelligently than we do, and then where should we be?",
-        "citation": "图灵档案馆引录；剑桥大学国王学院图灵档案 “Turing Quotes” 收录",
-        "sourceUrl": "https://turingarchive.kings.cam.ac.uk/turing-quotes",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "feynman-not-knowing-universe",
-        "text": "我不因为不知道事情而恐惧，不因为迷失在一个没有目的的神秘宇宙中而恐惧——就我所能判断的而言，事情本来就是这样。",
-        "author": "理查德·费曼",
-        "source": "BBC 访谈《发现的乐趣》（The Pleasure of Finding Things Out, 1981）",
-        "original": "I don't feel frightened by not knowing things, by being lost in a mysterious universe without any purpose, which is the way it really is as far as I can tell.",
-        "citation": "费曼在 BBC 节目中的自述；该访谈文字版收入同名文集，多家科学史资料收录",
-        "sourceUrl": "https://www.bbc.co.uk/programmes/p018dvyg",
-        "createdAt": "2026-12-01"
-    },
-    {
-        "id": "wei-nothing-possessed-but-i",
-        "text": "我们在世上不拥有任何东西，因为偶然可以夺走一切，除了说“我”的能力。",
-        "author": "西蒙娜·薇依",
-        "source": "《重负与神恩》（La Pesanteur et la Grâce）",
-        "original": "Nous ne possédons rien au monde, car le hasard peut tout nous ôter, sauf le pouvoir de dire « je ».",
-        "citation": "该书 1947 年遗稿出版；西班牙《机密报》相关思想评述引录该句并注明出自《重负与神恩》",
-        "sourceUrl": "https://www.elconfidencial.com/cultura/2026-04-01/simone-weil-filosofa-frase_4108541/",
-        "createdAt": "2026-12-01"
-    },
+[
+  {
+    "id": "q-001",
+    "text": "行到水穷处，坐看云起时。",
+    "author": "王维",
+    "source": "《终南别业》"
+  },
+  {
+    "id": "q-002",
+    "text": "采菊东篱下，悠然见南山。",
+    "author": "陶渊明",
+    "source": "《饮酒·其五》"
+  },
+  {
+    "id": "q-003",
+    "text": "海内存知己，天涯若比邻。",
+    "author": "王勃",
+    "source": "《送杜少府之任蜀州》"
+  },
+  {
+    "id": "q-004",
+    "text": "山重水复疑无路，柳暗花明又一村。",
+    "author": "陆游",
+    "source": "《游山西村》"
+  },
+  {
+    "id": "q-005",
+    "text": "沉舟侧畔千帆过，病树前头万木春。",
+    "author": "刘禹锡",
+    "source": "《酬乐天扬州初逢席上见赠》"
+  },
+  {
+    "id": "q-006",
+    "text": "人生如逆旅，我亦是行人。",
+    "author": "苏轼",
+    "source": "《临江仙·送钱穆父》"
+  },
+  {
+    "id": "q-007",
+    "text": "黑夜给了我黑色的眼睛，我却用它寻找光明。",
+    "author": "顾城",
+    "source": "《一代人》"
+  },
+  {
+    "id": "q-008",
+    "text": "面朝大海，春暖花开。",
+    "author": "海子",
+    "source": "《面朝大海，春暖花开》"
+  },
+  {
+    "id": "q-009",
+    "text": "我达达的马蹄是美丽的错误。",
+    "author": "郑愁予",
+    "source": "《错误》"
+  },
+  {
+    "id": "q-010",
+    "text": "你记得也好，最好你忘掉。",
+    "author": "徐志摩",
+    "source": "《偶然》"
+  },
+  {
+    "id": "q-011",
+    "text": "从明天起，做一个幸福的人。",
+    "author": "海子",
+    "source": "《面朝大海，春暖花开》"
+  },
+  {
+    "id": "q-012",
+    "text": "一个人可以被毁灭，但不能被打败。",
+    "author": "欧内斯特·海明威",
+    "source": "《老人与海》"
+  },
+  {
+    "id": "q-013",
+    "text": "真正重要的东西，用眼睛是看不见的。",
+    "author": "安托万·德·圣埃克苏佩里",
+    "source": "《小王子》"
+  },
+  {
+    "id": "q-014",
+    "text": "我步入丛林，因为我希望生活得有意义。",
+    "author": "亨利·戴维·梭罗",
+    "source": "《瓦尔登湖》"
+  },
+  {
+    "id": "q-015",
+    "text": "生如夏花之绚烂，死如秋叶之静美。",
+    "author": "泰戈尔",
+    "source": "《飞鸟集》"
+  },
+  {
+    "id": "q-016",
+    "text": "这是最好的时代，也是最坏的时代。",
+    "author": "查尔斯·狄更斯",
+    "source": "《双城记》"
+  },
+  {
+    "id": "q-017",
+    "text": "我们仰望同一片天空，却看着不同的地方。",
+    "author": "村上春树",
+    "source": "《挪威的森林》"
+  },
+  {
+    "id": "q-018",
+    "text": "幸福的家庭都是相似的，不幸的家庭各有各的不幸。",
+    "author": "列夫·托尔斯泰",
+    "source": "《安娜·卡列尼娜》"
+  },
+  {
+    "id": "q-019",
+    "text": "生活在别处。",
+    "author": "米兰·昆德拉",
+    "source": "《生活在别处》"
+  },
+  {
+    "id": "q-020",
+    "text": "人是一根能思想的苇草。",
+    "author": "布莱兹·帕斯卡",
+    "source": "《思想录》"
+  },
+  {
+    "id": "q-021",
+    "text": "我不是鸟，也没有网罗捕捉我。",
+    "author": "夏洛蒂·勃朗特",
+    "source": "《简·爱》"
+  },
+  {
+    "id": "q-022",
+    "text": "凡是过往，皆为序章。",
+    "author": "威廉·莎士比亚",
+    "source": "《暴风雨》"
+  },
+  {
+    "id": "q-023",
+    "text": "冬天来了，春天还会远吗？",
+    "author": "珀西·比希·雪莱",
+    "source": "《西风颂》"
+  },
+  {
+    "id": "q-024",
+    "text": "我们唯一需要恐惧的，就是恐惧本身。",
+    "author": "富兰克林·德拉诺·罗斯福",
+    "source": "罗斯福首次就职演说"
+  },
+  {
+    "id": "q-025",
+    "text": "一个人知道自己为什么而活，就能忍受任何一种生活。",
+    "author": "弗里德里希·尼采",
+    "source": "《偶像的黄昏》"
+  },
+  {
+    "id": "q-026",
+    "text": "我思故我在。",
+    "author": "勒内·笛卡尔",
+    "source": "《谈谈方法》"
+  },
+  {
+    "id": "q-027",
+    "text": "毕竟，明天又是新的一天。",
+    "author": "电影台词",
+    "source": "电影《乱世佳人》"
+  },
+  {
+    "id": "q-028",
+    "text": "希望是美好的，也许是人间至善。",
+    "author": "电影台词",
+    "source": "电影《肖申克的救赎》"
+  },
+  {
+    "id": "q-029",
+    "text": "生活就像一盒巧克力，你永远不知道下一颗是什么味道。",
+    "author": "电影台词",
+    "source": "电影《阿甘正传》"
+  },
+  {
+    "id": "q-030",
+    "text": "有些鸟儿是关不住的。",
+    "author": "电影台词",
+    "source": "电影《肖申克的救赎》"
+  },
+  {
+    "id": "q-031",
+    "text": "为什么我们跌倒？为了学会重新站起来。",
+    "author": "电影台词",
+    "source": "电影《蝙蝠侠：侠影之谜》"
+  },
+  {
+    "id": "q-032",
+    "text": "没有人是完美的。",
+    "author": "电影台词",
+    "source": "电影《热情似火》"
+  },
+  {
+    "id": "q-033",
+    "text": "及时行乐，抓住今天。",
+    "author": "电影台词",
+    "source": "电影《死亡诗社》"
+  },
+  {
+    "id": "q-034",
+    "text": "愿原力与你同在。",
+    "author": "电影台词",
+    "source": "电影《星球大战》"
+  },
+  {
+    "id": "q-035",
+    "text": "飞向宇宙，浩瀚无垠！",
+    "author": "电影台词",
+    "source": "电影《玩具总动员》"
+  },
+  {
+    "id": "q-036",
+    "text": "人生没有彩排，每一天都是现场直播。",
+    "author": "电影台词",
+    "source": "电影《楚门的世界》"
+  },
+  {
+    "id": "q-037",
+    "text": "我想成为一个更好的人。",
+    "author": "电影台词",
+    "source": "电影《尽善尽美》"
+  },
+  {
+    "id": "q-038",
+    "text": "只要你想，人生随时可以重新开始。",
+    "author": "电影台词",
+    "source": "电影《本杰明·巴顿奇事》"
+  },
+  {
+    "id": "q-039",
+    "text": "你不能总是停留在过去。",
+    "author": "电影台词",
+    "source": "电影《飞屋环游记》"
+  },
+  {
+    "id": "q-040",
+    "text": "向前走，别回头。",
+    "author": "电影台词",
+    "source": "电影《千与千寻》"
+  },
+  {
+    "id": "q-041",
+    "text": "未经审视的生活不值得过。",
+    "author": "苏格拉底",
+    "source": "柏拉图《申辩篇》"
+  },
+  {
+    "id": "q-042",
+    "text": "千里之行，始于足下。",
+    "author": "老子",
+    "source": "《道德经》"
+  },
+  {
+    "id": "q-043",
+    "text": "知之者不如好之者，好之者不如乐之者。",
+    "author": "孔子",
+    "source": "《论语·雍也》"
+  },
+  {
+    "id": "q-044",
+    "text": "人不能两次踏进同一条河流。",
+    "author": "赫拉克利特",
+    "source": "赫拉克利特哲学残篇"
+  },
+  {
+    "id": "q-045",
+    "text": "困扰人的不是事情本身，而是人对事情的看法。",
+    "author": "爱比克泰德",
+    "source": "《手册》"
+  },
+  {
+    "id": "q-046",
+    "text": "想象力比知识更重要。",
+    "author": "阿尔伯特·爱因斯坦",
+    "source": "1929 年《星期六晚邮报》采访"
+  },
+  {
+    "id": "q-047",
+    "text": "凡是不能毁灭我的，必使我强大。",
+    "author": "弗里德里希·尼采",
+    "source": "《偶像的黄昏》"
+  },
+  {
+    "id": "q-048",
+    "text": "人生而自由，却无往不在枷锁之中。",
+    "author": "让-雅克·卢梭",
+    "source": "《社会契约论》"
+  },
+  {
+    "id": "q-049",
+    "text": "吾生也有涯，而知也无涯。",
+    "author": "庄子",
+    "source": "《庄子·养生主》"
+  },
+  {
+    "id": "q-050",
+    "text": "你可以控制自己的思想，却不能控制外界发生的一切。",
+    "author": "马可·奥勒留",
+    "source": "《沉思录》"
+  },
+  {
+    "id": "camus-rebel-we-exist",
+    "text": "我反抗，故我们存在。",
+    "author": "阿尔贝·加缪",
+    "source": "《反抗者》",
+    "original": "Je me révolte, donc nous sommes.",
+    "citation": "《反抗者》第四部分“反抗与艺术”前后的核心命题；中文版可参见浦睿文化｜湖南文艺出版社 2025 年译本（严慧莹译）",
+    "sourceUrl": "https://news.qq.com/rain/a/20250623A05J8Z00",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "borges-moon-sadness",
+    "text": "我给你一个久久地望着孤月的人的悲哀。",
+    "author": "豪尔赫·路易斯·博尔赫斯",
+    "source": "《我用什么才能留住你》",
+    "original": "Te ofrezco la tristeza de un hombre que ha mirado largamente la luna solitaria.",
+    "citation": "该诗写于 1934 年，后收入诗集《另一个，同一个》（1964）；此句为诗中名句之一",
+    "sourceUrl": "https://baike.baidu.com/item/我用什么才能留住你",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "dostoevsky-dont-lie-to-yourself",
+    "text": "主要的是勿对自己说谎。",
+    "author": "费奥多尔·陀思妥耶夫斯基",
+    "source": "《卡拉马佐夫兄弟》",
+    "original": "Главное — не лгите себе.",
+    "citation": "小说中佐西马长老的教诲，荣如德译本引作“主要的是勿对自己说谎”；参见豆瓣《卡拉马佐夫兄弟》原文摘录",
+    "sourceUrl": "https://book.douban.com/subject/1043049/doubanapp/dispatch?uri=/annotation/11095739/",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "liu-cixin-arrogance-not-weakness",
+    "text": "弱小和无知不是生存的障碍，傲慢才是。",
+    "author": "刘慈欣",
+    "source": "《三体Ⅲ·死神永生》",
+    "original": "弱小和无知不是生存的障碍，傲慢才是。",
+    "citation": "重庆出版社 2010 年版，第 414 页；书中白 Ice 的台词",
+    "sourceUrl": "https://book.douban.com/annotation/104550799/",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "yu-hua-live-for-living-itself",
+    "text": "人是为活着本身而活着的，而不是为了活着之外的任何事物所活着。",
+    "author": "余华",
+    "source": "《活着》",
+    "original": "人是为活着本身而活着的，而不是为了活着之外的任何事物所活着。",
+    "citation": "《活着》中文版自序；作家出版社版序言第 3 页附近",
+    "sourceUrl": "https://book.douban.com/annotation/20001445/",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "blade-runner-tears-in-rain",
+    "text": "所有这些时刻，终将随时间消逝，一如眼泪消失在雨中。",
+    "author": "罗伊·巴蒂（《银翼杀手》角色，鲁特格尔·哈尔饰）",
+    "source": "电影《银翼杀手》（Blade Runner, 1982）",
+    "original": "All those... moments... will be lost in time, like tears... in... rain.",
+    "citation": "影片结尾 Roy Batty 的临终独白；英文原文及通行中译见维基百科“雨中泪水独白”词条",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/雨中泪水独白",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "lotr-sam-carry-you",
+    "text": "我背不动它……但我可以背你！",
+    "author": "山姆怀斯·甘姆吉（《指环王》角色，肖恩·奥斯汀饰）",
+    "source": "电影《指环王：王者归来》（The Lord of the Rings: The Return of the King, 2003）",
+    "original": "I can't carry it for you... but I can carry you!",
+    "citation": "末日火山前 Sam 对 Frodo 说的台词；IMDb 引作 “I can't carry it for you... but I can carry you!”",
+    "sourceUrl": "https://www.imdb.com/title/tt0167260/quotes/?item=qt0355188",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "sagan-pale-blue-dot-home",
+    "text": "就在这里。那是家园。那就是我们。",
+    "author": "卡尔·萨根",
+    "source": "《暗淡蓝点》（Pale Blue Dot）",
+    "original": "That's here. That's home. That's us.",
+    "citation": "Random House 1994 年版；中文可参见叶式辉、黄一勤译，上海科技教育出版社 2000 年版。通行中译也引作“那是我们的家园，我们的一切”",
+    "sourceUrl": "https://zh.wikipedia.org/wiki/暗淡蓝点",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "arendt-thought-life-experience",
+    "text": "思想自身乃是源自生活经验中的事件，而且必须始终与它们维持联结，将它们作为指引方向的唯一路标。",
+    "author": "汉娜·阿伦特",
+    "source": "《过去与未来之间：政治思考的八场练习》",
+    "original": "Thought itself arises out of incidents of living experience and must remain bound to them as the only guideposts by which to take its bearings.",
+    "citation": "该书序言；中译见上海人民出版社/译林出版社相关译本及澎湃新闻书摘",
+    "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_28932107",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "darwin-endless-forms",
+    "text": "……最美丽、最奇妙的无尽形态，过去在演化，现在仍在演化。",
+    "author": "查尔斯·达尔文",
+    "source": "《物种起源》（On the Origin of Species）",
+    "original": "…endless forms most beautiful and most wonderful have been, and are being, evolved.",
+    "citation": "全书结尾段；Google Books 所引《物种起源》作者简介页亦收录此句",
+    "sourceUrl": "https://books.google.com.sg/books/about/On_the_Origin_of_Species.html?id=QYgAAAAAMAAJ",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "beauvoir-becoming-woman",
+    "text": "我们并非生来就是女人，而是成为女人。",
+    "author": "西蒙娜·德·波伏娃",
+    "source": "《第二性》（Le Deuxième Sexe）",
+    "original": "On ne naît pas femme, on le devient.",
+    "citation": "法语原句出自《第二性》；郑克鲁译本、上海译文出版社版通行中译亦作“女人不是天生的，而是后天形成的”",
+    "sourceUrl": "https://www.hujiang.com/fr/bei/er/4783.html",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "life-is-beautiful-sunflowers",
+    "text": "你看向日葵：它们向太阳弯腰，但如果一棵向日葵弯得太厉害，那就说明它已经死了。",
+    "author": "圭多（《美丽人生》角色，罗伯托·贝尼尼饰）",
+    "source": "电影《美丽人生》（La vita è bella, 1997）",
+    "original": "Guarda i girasoli: loro si inchinano al sole, ma se uno è troppo inchinato vuol dire che è morto.",
+    "citation": "影片中圭多台词；意大利语原文见沪江意大利语整理的经典台词",
+    "sourceUrl": "https://it.hujiang.com/new/p793105/",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "russell-beggar-jealousy",
+    "text": "乞丐并不会妒忌百万富翁，但是他肯定会妒忌收入更高的乞丐。",
+    "author": "伯特兰·罗素",
+    "source": "《幸福之路》（The Conquest of Happiness）",
+    "original": "乞丐并不会妒忌百万富翁，但是他肯定会妒忌收入更高的乞丐。",
+    "citation": "1930 年出版；维基语录引录该句并标注出自《幸福之路》",
+    "sourceUrl": "https://zh.wikiquote.org/wiki/伯特兰·罗素",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "fitzgerald-boats-against-current",
+    "text": "于是我们奋力向前划，逆流而上的小舟，不停地倒退，进入过去。",
+    "author": "F. S. 司各特·菲茨杰拉德",
+    "source": "《了不起的盖茨比》（The Great Gatsby）",
+    "original": "So we beat on, boats against the current, borne back ceaselessly into the past.",
+    "citation": "全书最后一句；Scribner 出版社通行版本",
+    "sourceUrl": "https://www.gutenberg.org/ebooks/64317",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "feynman-not-fool-yourself",
+    "text": "第一条原则是：你不能欺骗自己——而你是最容易被自己欺骗的人。",
+    "author": "理查德·费曼",
+    "source": "1974 年加州理工学院毕业典礼演讲《货物崇拜科学》（Cargo Cult Science）",
+    "original": "The first principle is that you must not fool yourself — and you are the easiest person to fool.",
+    "citation": "该演讲后发表于《工程与科学》杂志；加州理工学院及多家学术资料收录原文",
+    "sourceUrl": "https://calteches.library.caltech.edu/51/2/CargoCult.htm",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "marquez-ice-remembrance",
+    "text": "许多年之后，面对行刑队，奥雷里亚诺·布恩迪亚上校将会回想起父亲带他去见识冰块的那个遥远的下午。",
+    "author": "加夫列尔·加西亚·马尔克斯",
+    "source": "《百年孤独》（Cien años de soledad）",
+    "original": "Muchos años después, frente al pelotón de fusilamiento, el coronel Aureliano Buendía había de recordar aquella tarde remota en que su padre lo llevó a conocer el hielo.",
+    "citation": "全书开篇第一句；范晔译本，南海出版公司版",
+    "sourceUrl": "https://book.douban.com/subject/6082808/",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "vonnegut-so-it-goes",
+    "text": "事情就是这样。",
+    "author": "库尔特·冯内古特",
+    "source": "《五号屠场》（Slaughterhouse-Five）",
+    "original": "So it goes.",
+    "citation": "小说中反复出现的叙述句，每当有人死去时出现；英文原版及冯内古特相关研究资料均收录",
+    "sourceUrl": "https://www.bookmall.com.cn/goods.php?id=20180925001",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "turing-machine-think-bbc",
+    "text": "如果机器能够思考，它可能会比我们思考得更聪明，那么我们将置身何处？",
+    "author": "艾伦·图灵",
+    "source": "1951 年 BBC 广播节目发言",
+    "original": "If a machine can think, it might think more intelligently than we do, and then where should we be?",
+    "citation": "图灵档案馆引录；剑桥大学国王学院图灵档案 “Turing Quotes” 收录",
+    "sourceUrl": "https://turingarchive.kings.cam.ac.uk/turing-quotes",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "feynman-not-knowing-universe",
+    "text": "我不因为不知道事情而恐惧，不因为迷失在一个没有目的的神秘宇宙中而恐惧——就我所能判断的而言，事情本来就是这样。",
+    "author": "理查德·费曼",
+    "source": "BBC 访谈《发现的乐趣》（The Pleasure of Finding Things Out, 1981）",
+    "original": "I don't feel frightened by not knowing things, by being lost in a mysterious universe without any purpose, which is the way it really is as far as I can tell.",
+    "citation": "费曼在 BBC 节目中的自述；该访谈文字版收入同名文集，多家科学史资料收录",
+    "sourceUrl": "https://www.bbc.co.uk/programmes/p018dvyg",
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "wei-nothing-possessed-but-i",
+    "text": "我们在世上不拥有任何东西，因为偶然可以夺走一切，除了说“我”的能力。",
+    "author": "西蒙娜·薇依",
+    "source": "《重负与神恩》（La Pesanteur et la Grâce）",
+    "original": "Nous ne possédons rien au monde, car le hasard peut tout nous ôter, sauf le pouvoir de dire « je ».",
+    "citation": "该书 1947 年遗稿出版；西班牙《机密报》相关思想评述引录该句并注明出自《重负与神恩》",
+    "sourceUrl": "https://www.elconfidencial.com/cultura/2026-04-01/simone-weil-filosofa-frase_4108541/",
+    "createdAt": "2026-12-01"
+  },
   {
     "id": "eliot-unhistoric-acts",
     "text": "世界一点点变好，有一部分靠的是那些没被写进历史的举动。",
@@ -548,5 +548,55 @@
     "citation": "第 23 章，维克多回望遭遇剧变后的感受。",
     "sourceUrl": "https://www.gutenberg.org/files/84/84-h/84-h.htm",
     "createdAt": "2026-12-14"
+  },
+  {
+    "id": "wilde-gutter-stars",
+    "text": "我们都身处阴沟，但有些人仍在仰望星空。",
+    "author": "奥斯卡·王尔德",
+    "source": "《温德米尔夫人的扇子》（Lady Windermere's Fan）",
+    "original": "No, we are all in the gutter, but some of us are looking at the stars.",
+    "citation": "第三幕，达林顿勋爵（Lord Darlington）回应Dumby的台词。此处为按原文自译。",
+    "sourceUrl": "https://www.gutenberg.org/files/790/790-h/790-h",
+    "createdAt": "2026-12-23"
+  },
+  {
+    "id": "doyle-obvious-things",
+    "text": "世界上尽是些显而易见的事，却从来没有人留意。",
+    "author": "阿瑟·柯南·道尔",
+    "source": "《巴斯克维尔的猎犬》（The Hound of the Baskervilles）",
+    "original": "The world is full of obvious things which nobody by any chance ever observes.",
+    "citation": "第3章 The Problem，福尔摩斯与华生对话。按原文自译。",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/2852/pg2852-images.html",
+    "createdAt": "2026-12-23"
+  },
+  {
+    "id": "james-knowing-what-to-overlook",
+    "text": "智慧的艺术，在于知道什么可以略过。",
+    "author": "威廉·詹姆斯",
+    "source": "《心理学原理》（The Principles of Psychology）",
+    "original": "the art of being wise is the art of knowing what to overlook.",
+    "citation": "第二卷，第22章 Reasoning，讨论思维如何选择关键信息的段落；为原句后半句。按原文自译。",
+    "sourceUrl": "https://www.gutenberg.org/files/57634/57634-h/57634-h.htm",
+    "createdAt": "2026-12-23"
+  },
+  {
+    "id": "bacon-read-to-weigh",
+    "text": "读书不是为了反驳争辩，也不是为了轻信或搜集谈资，而是为了权衡和思考。",
+    "author": "弗朗西斯·培根",
+    "source": "《培根随笔》（Essays or Counsels, Civil and Moral）·《论读书》",
+    "original": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
+    "citation": "Of Studies 一篇，阅读目的的论述。按原文自译。",
+    "sourceUrl": "https://www.gutenberg.org/files/575/575-h/575-h.htm",
+    "createdAt": "2026-12-23"
+  },
+  {
+    "id": "tennyson-part-of-all-i-met",
+    "text": "我是我所遇见的一切的一部分。",
+    "author": "阿尔弗雷德·丁尼生",
+    "source": "《尤利西斯》（Ulysses）",
+    "original": "I am a part of all that I have met;",
+    "citation": "诗中尤利西斯回顾阅历之句。按原文自译（意译）。",
+    "sourceUrl": "https://www.gutenberg.org/cache/epub/8601/pg8601-images.html",
+    "createdAt": "2026-12-23"
   }
 ]
