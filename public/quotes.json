@@ -598,5 +598,55 @@
     "citation": "诗中尤利西斯回顾阅历之句。按原文自译（意译）。",
     "sourceUrl": "https://www.gutenberg.org/cache/epub/8601/pg8601-images.html",
     "createdAt": "2026-12-23"
+  },
+  {
+    "id": "morris-useful-or-beautiful",
+    "text": "家中不要摆放任何你既不认为实用，也不觉得美观的东西。",
+    "author": "威廉·莫里斯",
+    "source": "《艺术的希望与忧虑》（Hopes and Fears for Art）·《生活之美》",
+    "original": "Have nothing in your houses that you do not know to be useful or believe to be beautiful.",
+    "citation": "The Beauty of Life 一篇，讨论居家陈设时提出的 golden rule；按原文自译。",
+    "sourceUrl": "https://www.gutenberg.org/files/3773/3773-h/3773-h.htm",
+    "createdAt": "2026-12-28"
+  },
+  {
+    "id": "stevenson-travel-hopefully",
+    "text": "怀着希望行走，比抵达目的地更好；真正的成功在于努力。",
+    "author": "罗伯特·路易斯·史蒂文森",
+    "source": "《童男女》（Virginibus Puerisque and Other Papers）·《黄金国》（El Dorado）",
+    "original": "to travel hopefully is a better thing than to arrive, and the true success is to labour.",
+    "citation": "El Dorado 最后一段末句的后半部分，按原文自译。",
+    "sourceUrl": "https://www.gutenberg.org/files/386/386-h/386-h.htm",
+    "createdAt": "2026-12-28"
+  },
+  {
+    "id": "pasteur-prepared-minds",
+    "text": "在观察的领域里，偶然只眷顾有所准备的头脑。",
+    "author": "路易·巴斯德",
+    "source": "1854年12月7日里尔理学院演讲",
+    "original": "dans les champs de l’observation le hasard ne favorise que les esprits préparés",
+    "citation": "《巴斯德全集》（Œuvres de Pasteur）Mélanges scientifiques et littéraires 部分，第131页，讲述奥斯特发现的段落；按法文自译。",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Louis_Pasteur_Universit%C3%A9_de_Lille_1854-1857_dans_les_champs_de_l%27observation_le_hasard_ne_favorise_que_les_esprits_pr%C3%A9par%C3%A9s.pdf#page=5",
+    "createdAt": "2026-12-28"
+  },
+  {
+    "id": "woolf-dined-well",
+    "text": "饭没有吃好，人便无法好好思考、好好去爱、好好入睡。",
+    "author": "弗吉尼亚·伍尔夫",
+    "source": "《一间自己的房间》（A Room of One’s Own）",
+    "original": "One cannot think well, love well, sleep well, if one has not dined well.",
+    "citation": "第一章，离开晚餐餐桌后讨论物质生活与精神活动关系的段落；按原文自译。",
+    "sourceUrl": "https://www.jacklynch.net/Texts/roomofonesown.html",
+    "createdAt": "2026-12-28"
+  },
+  {
+    "id": "luxun-path-made-by-walking",
+    "text": "其实地上本没有路；走的人多了，也便成了路。",
+    "author": "鲁迅",
+    "source": "《故乡》",
+    "original": "其实地上本没有路；走的人多了，也便成了路。",
+    "citation": "小说结尾，叙述者思考后辈的新生活与希望；据维基文库收录文本，保留该版本标点。",
+    "sourceUrl": "https://zh.wikisource.org/zh-hans/%E6%95%85%E9%84%89",
+    "createdAt": "2026-12-28"
   }
 ]
